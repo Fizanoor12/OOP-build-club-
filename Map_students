@@ -1,0 +1,30 @@
+
+#include <iostream>
+#include <map>
+#include <string>
+using namespace std;
+
+int main() {
+
+    map<string, int> students; //create a map
+
+//insert stu names nd grades
+    students["Ali"] = 85;
+    students["Ahmed"] = 45;
+    students["Sara"] = 90;
+    students["Usman"] = 30;
+    students["Ayesha"] = 75;
+
+    // Display passing students
+    cout << "Passing Students:" << endl;
+
+    for (auto student : students) {
+
+        if (student.second >= 50) {
+            cout << "Name: " << student.first
+                 << "  Marks: " << student.second << endl;
+        }
+    }
+
+    return 0;
+}
